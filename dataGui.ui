@@ -1,0 +1,4540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1155</width>
+    <height>729</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Daily Routine Application</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout_48">
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="currentIndex">
+       <number>6</number>
+      </property>
+      <widget class="QWidget" name="homeTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#homeTab{  border-image:url(backgrounds/xenoblade.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Home</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_39">
+        <item>
+         <widget class="QPushButton" name="mcl4Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color : rgba(0, 0, 0, 100);
+    border-style: outset;
+color: rgb(255, 255, 255);
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+}
+
+QPushButton:hover{
+background-color:rgba(220, 220, 220,50);
+}</string>
+          </property>
+          <property name="text">
+           <string>MCL 4</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="mcl5Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color : rgba(0, 0, 0, 100);
+    border-style: outset;
+color: rgb(255, 255, 255);
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+
+}
+
+QPushButton:hover{
+background-color:rgba(220, 220, 220,50);
+}</string>
+          </property>
+          <property name="text">
+           <string>MCL 5</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="mcl6Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color : rgba(0, 0, 0, 100);
+	color: rgb(255, 255, 255);
+    border-style: outset;
+
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+}
+
+QPushButton:hover{
+background-color:rgba(220, 220, 220,50);
+}</string>
+          </property>
+          <property name="text">
+           <string>MCL 6</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="coatingMassTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#coatingMassTab{  border-image:url(backgrounds/uraya.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Coating Mass</string>
+       </attribute>
+       <layout class="QGridLayout" name="gridLayout_2">
+        <item row="0" column="0">
+         <layout class="QVBoxLayout" name="overallVerticalLayout" stretch="1,10,1">
+          <item>
+           <widget class="QFrame" name="inputFrameCoatingMass">
+            <property name="styleSheet">
+             <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout">
+             <item>
+              <spacer name="horizontalSpacer_3">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>106</width>
+                 <height>92</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout" stretch="1,2">
+               <item>
+                <widget class="QLineEdit" name="inputCoilCoatingMass">
+                 <property name="styleSheet">
+                  <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="getResultsButtonCoatingMass">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+	color: rgb(0, 0, 0);
+    min-width: 10em;
+    padding: 6px;
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Get Data</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <layout class="QGridLayout" name="gridLayout">
+               <item row="0" column="0">
+                <widget class="QLabel" name="startDateLabelCoatingMass">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 15px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Start Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item row="0" column="1">
+                <widget class="QDateEdit" name="startDateEditCoatingMass"/>
+               </item>
+               <item row="1" column="0">
+                <widget class="QLabel" name="endDateLabelCoatingMass">
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 15px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>End Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item row="1" column="1">
+                <widget class="QDateEdit" name="endDateEditCoatingMass"/>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_2">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>106</width>
+                 <height>92</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="resultsTableCoatingMass">
+            <property name="styleSheet">
+             <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="frame_15">
+            <property name="styleSheet">
+             <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_62">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_2">
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_59">
+                 <item>
+                  <widget class="QLabel" name="label_10">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>North</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_58">
+                   <item>
+                    <layout class="QGridLayout" name="gridLayout_9">
+                     <item row="1" column="1">
+                      <widget class="QLineEdit" name="northTopOutput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="2" column="0">
+                      <widget class="QLineEdit" name="northBottomInput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="2" column="1">
+                      <widget class="QLineEdit" name="northBottomOutput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="1" column="0">
+                      <widget class="QLineEdit" name="northTopInput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="0" column="0">
+                      <widget class="QLineEdit" name="northInitial">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="northAverage">
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_60">
+                 <item>
+                  <widget class="QLabel" name="label_11">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Centre</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_57">
+                   <item>
+                    <layout class="QGridLayout" name="gridLayout_4">
+                     <item row="2" column="0">
+                      <widget class="QLineEdit" name="centreBottomInput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="1" column="0">
+                      <widget class="QLineEdit" name="centreTopInput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="1" column="1">
+                      <widget class="QLineEdit" name="centreTopOutput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="2" column="1">
+                      <widget class="QLineEdit" name="centreBottomOutput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="0" column="0">
+                      <widget class="QLineEdit" name="centreInitial">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="centreAverage">
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_61">
+                 <item>
+                  <widget class="QLabel" name="label_12">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>South</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_56">
+                   <item>
+                    <layout class="QGridLayout" name="gridLayout_3">
+                     <item row="1" column="1">
+                      <widget class="QLineEdit" name="southTopOutput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="2" column="1">
+                      <widget class="QLineEdit" name="southBottomOutput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="2" column="0">
+                      <widget class="QLineEdit" name="southBottomInput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="1" column="0">
+                      <widget class="QLineEdit" name="southTopInput">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                     <item row="0" column="0">
+                      <widget class="QLineEdit" name="southInitial">
+                       <property name="styleSheet">
+                        <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="southAverage">
+                     <property name="styleSheet">
+                      <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_55" stretch="3,4,3">
+                 <item>
+                  <spacer name="verticalSpacer">
+                   <property name="orientation">
+                    <enum>Qt::Vertical</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>20</width>
+                     <height>40</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QLineEdit" name="averageCoatingMass">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Expanding" vsizetype="Minimum">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 127);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="calculateCoatingMassButton">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Calculate</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="allTransactionsTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#allTransactionsTab{  border-image:url(backgrounds/arkham.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>All Transactions</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_20" stretch="1,15">
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+           <widget class="QFrame" name="coilListFrame">
+            <property name="styleSheet">
+             <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_25">
+             <item>
+              <widget class="QLineEdit" name="inputCoilNumberLineEdit">
+               <property name="styleSheet">
+                <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_24">
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_4">
+                 <item>
+                  <widget class="QLabel" name="label_2">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Unit Type</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QComboBox" name="unitTypeComboBox"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_5">
+                 <item>
+                  <widget class="QLabel" name="label">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Product Type</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLineEdit" name="productLineEdit"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_12">
+                 <item>
+                  <widget class="QLabel" name="label_4">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Thickness</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLineEdit" name="thicknessLineEdit"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_13">
+                 <item>
+                  <widget class="QLabel" name="label_5">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Width</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLineEdit" name="widthLineEdit"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_14">
+                 <item>
+                  <widget class="QLabel" name="label_3">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>End Customer</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QComboBox" name="endCustomerComboBox"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_16">
+                 <item>
+                  <widget class="QLabel" name="startDateLabelAllTransactions">
+                   <property name="layoutDirection">
+                    <enum>Qt::LeftToRight</enum>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Start Date</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QDateEdit" name="startDateEditAllTransactions"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_15">
+                 <item>
+                  <widget class="QLabel" name="endDateLabelAllTransactions">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 2px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>End Date</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QDateEdit" name="endDateEditAllTransactions"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <widget class="QPushButton" name="getTransactionListButton">
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Get Coil List</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="calculateFrame">
+            <property name="styleSheet">
+             <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_26">
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_22">
+               <item>
+                <widget class="QPushButton" name="exportTransactionsTableButton">
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+   background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Export Table</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QComboBox" name="resultOptionsAllTransactionsComboBox"/>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_18">
+                 <item>
+                  <widget class="QLabel" name="resultsLabelAllTransactions">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 20px;
+    min-width: 10em;
+    padding: 2px;
+	color: rgb(0, 0, 0);
+
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Result</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <widget class="QPushButton" name="calculateAllTransactionsButton">
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Calculate</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="resultsAllTransactionsTable">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="coilSearchTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#coilSearchTab{  border-image:url(backgrounds/bravelyDefault.webp);}</string>
+       </property>
+       <attribute name="title">
+        <string>Coil Search</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_38">
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_37">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_27">
+            <item>
+             <spacer name="horizontalSpacer_7">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="coilSearchInput">
+              <property name="styleSheet">
+               <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="horizontalSpacer_8">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QPushButton" name="coilSearchButton">
+              <property name="styleSheet">
+               <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+              </property>
+              <property name="text">
+               <string>Search</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="horizontalSpacer_9">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="resultsTableCoilSearch">
+            <property name="styleSheet">
+             <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+
+    padding: 6px;
+}</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="holdListTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#holdListTab{  border-image:url(backgrounds/botw.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Hold List</string>
+       </attribute>
+       <layout class="QGridLayout" name="gridLayout_6">
+        <item row="0" column="0">
+         <layout class="QVBoxLayout" name="verticalLayout_8" stretch="1,15">
+          <item>
+           <widget class="QFrame" name="inputFrameHoldList">
+            <property name="styleSheet">
+             <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+
+    padding: 6px;
+}</string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout_19">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_6" stretch="2,4,10,4,2">
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_5" stretch="2,0,0">
+                 <item>
+                  <widget class="QPushButton" name="getResultsButtonHoldList">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                     <horstretch>1</horstretch>
+                     <verstretch>3</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Refresh</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="actionCoilOnHoldButton">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="mouseTracking">
+                    <bool>false</bool>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Action Coil</string>
+                   </property>
+                   <property name="autoDefault">
+                    <bool>false</bool>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="actionedCoilsHistoryButton">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color:rgb(255, 185, 8);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>History of actioned coils</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_4">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_18">
+                 <item>
+                  <widget class="QTextEdit" name="commentOnHoldTextEdit">
+                   <property name="styleSheet">
+                    <string notr="true">QTextEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="addCommentOnHoldButton">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Add Comment</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_5">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="stocktreeButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color:rgb(255, 170, 0);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>WP Orders</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="resultsTableHoldList">
+            <property name="styleSheet">
+             <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+
+    padding: 6px;
+}</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="npftReportTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#npftReportTab{  border-image:url(backgrounds/crash.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Weekly NPFT Report</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_9">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_3" stretch="10,4">
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_6" stretch="1,10">
+            <item>
+             <widget class="QFrame" name="inputFrameNPFTReportList">
+              <property name="styleSheet">
+               <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+
+    padding: 6px;
+}</string>
+              </property>
+              <property name="frameShape">
+               <enum>QFrame::StyledPanel</enum>
+              </property>
+              <property name="frameShadow">
+               <enum>QFrame::Raised</enum>
+              </property>
+              <layout class="QHBoxLayout" name="horizontalLayout_8">
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_9" stretch="1,1,1,2,1,0">
+                 <item>
+                  <spacer name="horizontalSpacer_10">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_11" stretch="2">
+                   <item>
+                    <widget class="QPushButton" name="getResultsButtonNPFTReport">
+                     <property name="sizePolicy">
+                      <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                       <horstretch>1</horstretch>
+                       <verstretch>3</verstretch>
+                      </sizepolicy>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                     </property>
+                     <property name="text">
+                      <string>Generate NPFT Report</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <spacer name="horizontalSpacer_11">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <layout class="QGridLayout" name="gridLayout_8">
+                   <item row="1" column="0">
+                    <widget class="QLabel" name="selectBSLWeekLabel">
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Select BSL Week</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="0" column="0">
+                    <widget class="QLabel" name="currentBSLWeekLabel">
+                     <property name="layoutDirection">
+                      <enum>Qt::LeftToRight</enum>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Current BSL Week</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                   <item row="1" column="1">
+                    <widget class="QSpinBox" name="selectBSLWeekSpinBox"/>
+                   </item>
+                   <item row="0" column="1">
+                    <widget class="QLCDNumber" name="currentBSLWeekNum">
+                     <property name="layoutDirection">
+                      <enum>Qt::LeftToRight</enum>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <spacer name="horizontalSpacer_12">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="npftDashboardButton">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton {
+    background-color: rgb(255, 238, 0);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 4px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(195, 198, 0)
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>Weekly Dashboard</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </widget>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="resultsTableNPFTReport">
+              <property name="styleSheet">
+               <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_7">
+            <item>
+             <widget class="QFrame" name="frame_14">
+              <property name="styleSheet">
+               <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+}</string>
+              </property>
+              <property name="frameShape">
+               <enum>QFrame::StyledPanel</enum>
+              </property>
+              <property name="frameShadow">
+               <enum>QFrame::Raised</enum>
+              </property>
+              <layout class="QVBoxLayout" name="verticalLayout_4">
+               <item>
+                <widget class="QPushButton" name="npftLinkButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(11, 190, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 4px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(6, 60, 255)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>NPFT Link</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="npftCSVButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(255, 169, 20);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 4px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 79, 20)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Weekly NPFT Reports Directory</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="npftSummaryTable">
+              <property name="styleSheet">
+               <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+}</string>
+              </property>
+              <attribute name="verticalHeaderVisible">
+               <bool>false</bool>
+              </attribute>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="npftReportSummary">
+       <property name="styleSheet">
+        <string notr="true">QWidget#npftReportSummary{  border-image:url(backgrounds/metroidDread.jpeg);}</string>
+       </property>
+       <attribute name="title">
+        <string>NPFT Summary</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_36">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_23" stretch="3,5">
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_29" stretch="1,0,10">
+            <item>
+             <widget class="QFrame" name="inputFrameNPFTReportList_3">
+              <property name="styleSheet">
+               <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+
+    padding: 6px;
+}</string>
+              </property>
+              <property name="frameShape">
+               <enum>QFrame::StyledPanel</enum>
+              </property>
+              <property name="frameShadow">
+               <enum>QFrame::Raised</enum>
+              </property>
+              <layout class="QHBoxLayout" name="horizontalLayout_26">
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_33">
+                 <item>
+                  <layout class="QHBoxLayout" name="horizontalLayout_24">
+                   <item>
+                    <widget class="QLabel" name="startDateLabelCoatingMass_2">
+                     <property name="layoutDirection">
+                      <enum>Qt::LeftToRight</enum>
+                     </property>
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    font: bold 15px;
+    padding: 6px;
+}
+
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Start Date</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QDateEdit" name="startDateEditNPFTPlot"/>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="horizontalLayout_25">
+                   <item>
+                    <widget class="QLabel" name="endDateLabelCoatingMass_2">
+                     <property name="styleSheet">
+                      <string notr="true">QLabel {
+    font: bold 15px;
+
+    padding: 6px;
+}
+
+</string>
+                     </property>
+                     <property name="text">
+                      <string>End Date</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QDateEdit" name="endDateEditNPFTPlot"/>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_35">
+                 <item>
+                  <widget class="QLabel" name="label_7">
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 15px;
+
+    padding: 6px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Plot Type</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QComboBox" name="npftPlotComboBox"/>
+                 </item>
+                 <item>
+                  <widget class="QComboBox" name="crewComboBox"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <widget class="QPushButton" name="generateNPFTPlotButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Generate</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="navigationBarNPFTPlot">
+              <property name="styleSheet">
+               <string notr="true">QLabel{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+              </property>
+              <property name="text">
+               <string/>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QFrame" name="npftPlotFrame">
+              <property name="styleSheet">
+               <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+              </property>
+              <property name="frameShape">
+               <enum>QFrame::StyledPanel</enum>
+              </property>
+              <property name="frameShadow">
+               <enum>QFrame::Raised</enum>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_34">
+            <item>
+             <widget class="QTableWidget" name="npftSummaryPlotTable">
+              <property name="styleSheet">
+               <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+}</string>
+              </property>
+              <attribute name="verticalHeaderVisible">
+               <bool>false</bool>
+              </attribute>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="coilsOnTest">
+       <property name="styleSheet">
+        <string notr="true">QWidget#coilsOnTest{  border-image:url(backgrounds/dq11Back.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Coils On Test</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_10" stretch="1,10">
+        <item>
+         <widget class="QFrame" name="inputFrameNPFTReportList_2">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_12">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_10">
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_21" stretch="2,0">
+               <item>
+                <widget class="QPushButton" name="releaseCoilOnTest">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>1</horstretch>
+                   <verstretch>3</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 14px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Release coil on test</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="getHistoryOfCoilsReleased">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color: rgb(255, 179, 0);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 14px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:
+	color: rgb(255, 108, 3);
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>History of released coils</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_15">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>24</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_3">
+               <item>
+                <widget class="QTextEdit" name="releaseCommentCoilsOnTest">
+                 <property name="styleSheet">
+                  <string notr="true">QTextEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="addReleaseCommentButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Add release comment</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_17">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="updateCoilsOnTestTable">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(5, 222, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 141, 255)
+}</string>
+               </property>
+               <property name="text">
+                <string>Update table</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="resultsTableCoilsOnTest">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="downgradesTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#downgradesTab{  border-image:url(backgrounds/mariogalaxy.png);}</string>
+       </property>
+       <attribute name="title">
+        <string>Downgrades</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_13" stretch="1,10">
+        <item>
+         <widget class="QFrame" name="frame">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_11">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_22">
+             <item>
+              <spacer name="horizontalSpacer_19">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_31">
+               <item>
+                <widget class="QPushButton" name="confirmDowngradeButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="mouseTracking">
+                  <bool>false</bool>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Confirm downgrade</string>
+                 </property>
+                 <property name="autoDefault">
+                  <bool>false</bool>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="historyDowngradeButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color:rgb(255, 185, 8);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>History of actioned coils</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_18">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_30">
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_17">
+                 <item>
+                  <widget class="QLabel" name="startDateLabelHoldList_2">
+                   <property name="layoutDirection">
+                    <enum>Qt::LeftToRight</enum>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>Start Date</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QDateEdit" name="startDateEditDowngrades"/>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="horizontalLayout_21">
+                 <item>
+                  <widget class="QLabel" name="startDateLabelHoldList_3">
+                   <property name="layoutDirection">
+                    <enum>Qt::LeftToRight</enum>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string>End Date</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QDateEdit" name="endDateEditDowngrades"/>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_20">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_32">
+               <item>
+                <widget class="QTextEdit" name="commentTextEditDowngrades">
+                 <property name="styleSheet">
+                  <string notr="true">QTextEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="addCommentDowngradesButton">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Add comment</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_21">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="getDowngradeListButton">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+               </property>
+               <property name="text">
+                <string>Get downgrade list</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_22">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="resultsTableDowngrades">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="testPlotTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#testPlotTab{  border-image:url(backgrounds/metroid.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Test Data Plots</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_14" stretch="3,10,1">
+        <item>
+         <widget class="QFrame" name="inputFrameTestPlot">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_40">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_65">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_41">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_6">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Start Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QDateEdit" name="startDateEditPlott"/>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_42">
+               <item>
+                <widget class="QLabel" name="endDateLabelHoldList_3">
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>End Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QDateEdit" name="endDateEditPlott"/>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_66">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_43">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_13">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Preferred" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Plot Type</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QComboBox" name="plotComboBoxx"/>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_44">
+             <item>
+              <widget class="QLabel" name="startDateLabelHoldList_14">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Preferred" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="layoutDirection">
+                <enum>Qt::LeftToRight</enum>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+               </property>
+               <property name="text">
+                <string>Interval</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="coilIntervalSpinBoxx"/>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QPushButton" name="displayPlotsButtonn">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+             </property>
+             <property name="text">
+              <string>Display Plot</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="plotFrame">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="navigationBarPlot">
+          <property name="styleSheet">
+           <string notr="true">QLabel{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="testTableTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#testTableTab{  border-image:url(backgrounds/p5.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Test Data</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_15" stretch="3,10,1">
+        <item>
+         <widget class="QFrame" name="frame_9">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_37">
+           <item>
+            <spacer name="horizontalSpacer_28">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_28">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_32">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_7">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Start coil</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLineEdit" name="inputStartCoil">
+                 <property name="styleSheet">
+                  <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_30">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_8">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>End coil</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLineEdit" name="inputEndCoil">
+                 <property name="styleSheet">
+                  <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_23">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_46">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_35">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_11">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Start Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QDateEdit" name="startDateTestData"/>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_36">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_16">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>End Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QDateEdit" name="endDateTestData"/>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_25">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_47">
+             <item>
+              <widget class="QLabel" name="startDateLabelHoldList_9">
+               <property name="layoutDirection">
+                <enum>Qt::LeftToRight</enum>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+}
+
+</string>
+               </property>
+               <property name="text">
+                <string>Test Type</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="testTypeComboBox"/>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_26">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QPushButton" name="getTestDataButton">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+             </property>
+             <property name="text">
+              <string>Show Data</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_27">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="resultsTableTestData">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="frame_13">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_34">
+           <item>
+            <widget class="QComboBox" name="calculateTestDataComboBox"/>
+           </item>
+           <item>
+            <widget class="QLabel" name="calculateResultTestDataLabel">
+             <property name="styleSheet">
+              <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+}
+
+</string>
+             </property>
+             <property name="text">
+              <string>Result</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="calculateTestDataButton">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(5, 222, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 141, 255)
+}</string>
+             </property>
+             <property name="text">
+              <string>Calculate</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="processDataPlotsTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#processDataPlotsTab{  border-image:url(backgrounds/smash.webp);}</string>
+       </property>
+       <attribute name="title">
+        <string>Process Data Plots</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_27" stretch="1,10,1">
+        <item>
+         <widget class="QFrame" name="inputFrameProcessPlot">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_45">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_67">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_46">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_10">
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Start Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QDateEdit" name="startDateEditProcessPlot"/>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_47">
+               <item>
+                <widget class="QLabel" name="endDateLabelHoldList_4">
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>End Date</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QDateEdit" name="endDateEditProcessPlot"/>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_68">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_48">
+               <item>
+                <widget class="QLabel" name="startDateLabelHoldList_15">
+                 <property name="sizePolicy">
+                  <sizepolicy hsizetype="Preferred" vsizetype="Minimum">
+                   <horstretch>0</horstretch>
+                   <verstretch>0</verstretch>
+                  </sizepolicy>
+                 </property>
+                 <property name="layoutDirection">
+                  <enum>Qt::LeftToRight</enum>
+                 </property>
+                 <property name="styleSheet">
+                  <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+                 </property>
+                 <property name="text">
+                  <string>Plot Type</string>
+                 </property>
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QComboBox" name="processPlotComboBox"/>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_49">
+             <item>
+              <widget class="QLabel" name="startDateLabelHoldList_18">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Preferred" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="layoutDirection">
+                <enum>Qt::LeftToRight</enum>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+</string>
+               </property>
+               <property name="text">
+                <string>Interval</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="coilIntervalProcessPlotSpinBox"/>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QPushButton" name="displayProcessPlotButton">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+             </property>
+             <property name="text">
+              <string>Display Plot</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="processPlotFrame">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="navigationBarProcessPlot">
+          <property name="styleSheet">
+           <string notr="true">QLabel{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="slitterCoilsTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#slitterCoilsTab{  border-image:url(backgrounds/smtv.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Slitter Coils</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_16" stretch="1,10,1">
+        <item>
+         <widget class="QFrame" name="frame_5">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_29">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_45">
+             <item>
+              <widget class="QPushButton" name="showSlitterTableButton">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color:rgb(101, 209, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 96, 255)
+}</string>
+               </property>
+               <property name="text">
+                <string>Show table</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="updateSlitterTestStatusButton">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}
+</string>
+               </property>
+               <property name="text">
+                <string>Update test status</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="showSlitterHistoryButton">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color:rgb(255, 185, 8);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 12px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+               </property>
+               <property name="text">
+                <string>History of slitted coils</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_49">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_28">
+               <item>
+                <spacer name="horizontalSpacer_24">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QLineEdit" name="slitterCoilLineEdit">
+                 <property name="alignment">
+                  <set>Qt::AlignCenter</set>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_29">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QComboBox" name="slitterTestStatusComboBox"/>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_6">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QCheckBox" name="slitScheduledCheck">
+                 <property name="styleSheet">
+                  <string notr="true">QCheckBox{
+font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(255,255,255);
+
+}</string>
+                 </property>
+                 <property name="text">
+                  <string>Is slit scheduled?</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QTextEdit" name="slitterCommentsTextEdit">
+               <property name="styleSheet">
+                <string notr="true">QTextEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QPushButton" name="saveSlitterCoilButton">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+             </property>
+             <property name="text">
+              <string>Save slitter coil</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="resultsTableSlitter">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_6">
+          <property name="styleSheet">
+           <string notr="true">QLabel{
+font: bold 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(255,255,255);
+    border-radius: 10px;
+
+background-color:rgba(255, 0, 0,50);
+}</string>
+          </property>
+          <property name="text">
+           <string>CHECK COIL MASS BEFORE SENDING TO SLIT</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="slitterScheduleTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#slitterScheduleTab{  border-image:url(backgrounds/totk.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Slitter Schedule</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_63" stretch="1,10">
+        <item>
+         <widget class="QFrame" name="frame_16">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QHBoxLayout" name="horizontalLayout_38">
+           <item>
+            <spacer name="horizontalSpacer_13">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QPushButton" name="refreshSlitterScheduleButton">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+               <horstretch>0</horstretch>
+               <verstretch>0</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 18px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}
+</string>
+             </property>
+             <property name="text">
+              <string>Refresh Slitter Schedule</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_30">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="slitterScheduleTable">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    font: bold 42px;
+
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="scheduledCoilsTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#scheduledCoilsTab{  border-image:url(backgrounds/spyro.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Scheduled Coils</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_17">
+        <item>
+         <widget class="QFrame" name="frame_11">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_52">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_31">
+             <item>
+              <widget class="QLabel" name="startDateLabelHoldList_12">
+               <property name="layoutDirection">
+                <enum>Qt::LeftToRight</enum>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(255, 255, 255);
+}
+
+</string>
+               </property>
+               <property name="text">
+                <string>Start Date</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="startDateEditSchedule"/>
+             </item>
+             <item>
+              <widget class="QLabel" name="startDateLabelHoldList_17">
+               <property name="layoutDirection">
+                <enum>Qt::LeftToRight</enum>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+color: rgb(255, 255, 255);
+
+}
+
+</string>
+               </property>
+               <property name="text">
+                <string>End Date</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="endDateEditSchedule"/>
+             </item>
+             <item>
+              <widget class="QPushButton" name="showScheduleButton">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 14px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+               </property>
+               <property name="text">
+                <string>Show Schedule</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="scheduledCoilsTable">
+          <property name="styleSheet">
+           <string notr="true">QTableWidget{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+
+    padding: 6px;
+}</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="frame_12">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_53">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_33">
+             <item>
+              <widget class="QComboBox" name="calculateScheduleComboBox"/>
+             </item>
+             <item>
+              <widget class="QLabel" name="calculatedResultSchedule">
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    font: bold 12px;
+    min-width: 5em;
+    padding: 6px;
+color: rgb(255, 255, 255);
+}
+</string>
+               </property>
+               <property name="text">
+                <string>Result</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="calculateScheduleButton">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(5, 222, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 16px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(11, 141, 255)
+}</string>
+               </property>
+               <property name="text">
+                <string>Calculate</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="coilHistoryTab">
+       <property name="styleSheet">
+        <string notr="true">QWidget#coilHistoryTab{  border-image:url(backgrounds/odyssey.jpg);}</string>
+       </property>
+       <attribute name="title">
+        <string>Coil History Tree</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_7" stretch="1,10">
+        <item>
+         <widget class="QFrame" name="frame_3">
+          <property name="styleSheet">
+           <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_20">
+           <item>
+            <spacer name="verticalSpacer_5">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="inputHistoryCoilTextEdit">
+             <property name="styleSheet">
+              <string notr="true">QLineEdit {
+    background-color: rgb(255, 255, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    font: 16px;
+    min-width: 5em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_2">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QDateEdit" name="startDateEditCoilHistory"/>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_4">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QDateEdit" name="endDateEditCoilHistory"/>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_3">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QPushButton" name="viewCoilHistoryButton">
+             <property name="sizePolicy">
+              <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+               <horstretch>1</horstretch>
+               <verstretch>3</verstretch>
+              </sizepolicy>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background-color: rgb(23, 255, 120);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 14px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(0, 170, 0)
+}</string>
+             </property>
+             <property name="text">
+              <string>View History Tree</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_6">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_23" stretch="15,1">
+          <item>
+           <widget class="QFrame" name="coilHistoryFrame">
+            <property name="styleSheet">
+             <string notr="true">QFrame{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="navigationBarCoilHistory">
+            <property name="styleSheet">
+             <string notr="true">QLabel{
+background-color : rgba(195, 195, 195,50);
+    border-style: outset;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="informationTab">
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <attribute name="title">
+        <string>Information</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_19">
+        <item>
+         <widget class="QPushButton" name="testSpecsMCL5Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(255, 15, 111);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Test Specifications - MCL 5</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="testSpecsMCL6Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(255, 194, 221);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Test Specifications - MCL 6</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="inspectionDocumentMCL6Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(12, 215, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Inspection Document - MCL 6</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="informationNotesButton">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(0, 255, 102);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Information Notes</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="packingManualButton">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(238, 2, 255);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Packing Manual</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="defectAtlasMCL5Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(255, 185, 8);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Defect Atlas - MLC 5</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="defectAtlasMCL6Button">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton {
+    background-color:rgb(255, 247, 17);
+    border-style: outset;
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: beige;
+    font: bold 24px;
+    min-width: 10em;
+    padding: 6px;
+	color: rgb(0, 0, 0);
+}
+
+QPushButton:hover{
+background-color:rgb(255, 106, 0)
+}</string>
+          </property>
+          <property name="text">
+           <string>Defect Atlas - MCL 6</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1155</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuClear_Clipboard">
+    <property name="title">
+     <string>Clipboard</string>
+    </property>
+    <addaction name="actionClear"/>
+   </widget>
+   <addaction name="menuClear_Clipboard"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionClear">
+   <property name="text">
+    <string>Clear</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
